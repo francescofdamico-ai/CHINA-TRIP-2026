@@ -2,7 +2,7 @@
 (()=>{'use strict';
 const BASE='https://ijqcahjvljhlkubyxygq.supabase.co';
 const KEY='sb_publishable_KPP1QhUXxrfjiDUfKg7ZZQ_bd9nuWkg';
-const HOME='https://francescofdamico-ai.github.io/china-trip/';
+const HOME='https://francescofdamico-ai.github.io/CHINA-TRIP-2026/';
 const STORAGE='china-trip-auth-token';
 const allowed=new Set(['2502b629-eb16-40d2-a6cd-907014af931f','bb6655ab-c0ad-41cc-a775-1f2736379231','68221743-4c7e-478b-8926-be549b9c2af6','84599a9c-306d-4f21-8279-30523f016171','9c6fc2aa-0f84-45ac-b915-a33d43db52a2']);
 const box=document.getElementById('loginbox');
