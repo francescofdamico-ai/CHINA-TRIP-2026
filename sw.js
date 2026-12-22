@@ -1,5 +1,5 @@
 /* China Trip static offline shell v13. Private API responses never cached. */
-const CACHE='china-trip-static-v18';
+const CACHE='china-trip-static-v19';
 const CORE=['./','./index.html','./data-v7.js','./route-plans.js','./app-v9.js','./google-login.js','./private-gate-v2.js','./travel-polish.css','./manifest.webmanifest'];
 const scope=new URL(self.registration.scope);
 function safe(url){const u=new URL(url);return u.origin===scope.origin&&u.pathname.startsWith(scope.pathname)&&!u.pathname.includes('/auth/');}
