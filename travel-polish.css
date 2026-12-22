@@ -1,0 +1,54 @@
+/* China Trip v10: editorial hierarchy, clearer plans, mobile-first */
+:root{--ct-jade:#087c70;--ct-ink:#173d43;--ct-soft:#f4f7f4}
+#days>h2{font-size:clamp(25px,4vw,32px);letter-spacing:-1.1px;margin:20px 0 3px}
+#days>.hint{font-size:12px;line-height:1.5;margin-bottom:18px}
+.dateheading{margin-top:19px!important;margin-bottom:9px!important}
+.dates{gap:8px!important;padding-bottom:17px!important}
+.dates .daypill{border-radius:18px!important;box-shadow:0 3px 13px #113c3810;transition:transform .15s ease}
+.destinationhero{border-radius:25px!important;box-shadow:0 14px 32px #153c3c24!important;margin:10px 0 16px!important}
+.quickpanel{margin:0 0 13px!important;border-radius:20px!important;padding:16px!important}
+.quicktitle{letter-spacing:.6px!important;font-size:12px!important}
+.quickrows>div{background:#f4f8f6!important}
+.routepicker{background:linear-gradient(145deg,#fff,#f1f8f5)!important;border:1px solid #cfe3da!important;border-radius:22px!important;padding:18px!important;margin:14px 0 15px!important;box-shadow:0 8px 25px #163d4110!important}
+.routepicker-head{font-size:17px!important;letter-spacing:-.3px}
+.routepicker-head small{font-size:12px!important;margin-top:3px}
+.routebuttons{display:grid!important;grid-template-columns:1fr 1fr;gap:9px!important;margin:15px 0!important}
+.routebuttons button{min-height:48px;border:1.5px solid #b7d6cc!important;border-radius:14px!important;font-size:14px!important;box-shadow:0 3px 10px #17473b0c}
+.routebuttons button[aria-pressed=true]{background:#087c70!important;border-color:#087c70!important;color:white!important;box-shadow:0 7px 18px #087c7036}
+.routenote{background:#eaf5ef;color:#315e55!important;border-radius:12px;padding:11px 12px;font-size:12px!important;line-height:1.55}
+.routetip{background:#fff5e5!important;color:#825c25!important;border-radius:12px!important;padding:11px 12px!important;font-size:12px!important;line-height:1.55}
+.daydashboard{margin:13px 0 19px!important}
+.daydashboard>div{border-radius:16px!important;padding:12px 6px!important}
+.sectionline h3{font-size:19px;letter-spacing:-.5px}
+.itinerary{gap:10px!important}
+.eventtile{border-radius:17px!important;box-shadow:0 4px 13px #163d410a!important}
+.eventtile summary{padding:13px!important;min-height:73px!important}
+.eventmain b{font-size:14px!important}
+.eventtile time{font-size:13px!important;white-space:nowrap}
+@media(max-width:420px){.routepicker{padding:14px!important}.routepicker-head{font-size:16px!important}.destinationhero{min-height:205px!important}.quickpanel{padding:13px!important}.daydashboard>div strong{font-size:20px!important}.eventicon{width:38px!important;flex-basis:38px!important}}
+@media(prefers-reduced-motion:reduce){.dates .daypill{transition:none!important}}
+/* V11: single flowing agenda, not a stack of cards */
+#daycontent .daydashboard{display:none!important}
+#daycontent .sectionline{margin:24px 2px 10px!important}
+#daycontent .sectionline h3{font-size:21px!important;margin:0!important}
+#daycontent .itinerary{display:block!important;position:relative;margin:0 0 16px 0;padding:4px 0 4px 0;background:#fff;border:1px solid #e0e9e4;border-radius:20px;overflow:hidden;box-shadow:0 7px 22px #163d4110}
+#daycontent .eventtile{border:0!important;border-radius:0!important;box-shadow:none!important;background:#fff!important;margin:0!important;position:relative}
+#daycontent .eventtile:not(:last-child){border-bottom:1px solid #edf0ee!important}
+#daycontent .eventtile summary{display:grid!important;grid-template-columns:64px 1fr auto!important;gap:10px!important;align-items:center!important;padding:14px 16px!important;min-height:65px!important;background:transparent!important}
+#daycontent .eventtile .eventicon{grid-column:1;grid-row:1;display:none!important}
+#daycontent .eventtile time{grid-column:1;grid-row:1;font-size:13px!important;font-weight:850!important;color:#087c70!important;align-self:start;margin-top:3px}
+#daycontent .eventtile .eventmain{grid-column:2;grid-row:1;min-width:0}
+#daycontent .eventtile .eventmain b{font-size:14px!important;font-weight:750!important;line-height:1.4!important}
+#daycontent .eventtile .eventmain small{display:inline-block!important;font-size:10px!important;font-weight:700!important;color:#607b7a!important;margin-top:3px}
+#daycontent .eventtile summary:after{content:'⌄';grid-column:3;grid-row:1;color:#879e9a;font-size:20px;align-self:center}
+#daycontent .eventtile[open] summary:after{content:'⌃'}
+#daycontent .eventtile.booked{background:#f0faf4!important}
+#daycontent .eventtile.booked time{color:#157c52!important}
+#daycontent .eventtile.booked .eventmain small{color:#237e54!important}
+#daycontent .eventtile.todo{background:#fff9ee!important}
+#daycontent .eventtile.todo time,#daycontent .eventtile.todo .eventmain small{color:#9d6c2a!important}
+#daycontent .eventtile .eventdetails{border-top:1px solid #e7ede9!important;background:transparent!important;margin-left:80px;padding:10px 16px 16px 0!important}
+#daycontent .eventtile .eventdetails p{margin:0 0 10px!important}
+#daycontent .routepicker{margin-top:13px!important}
+#daycontent .extras{border-radius:18px!important;margin-top:16px!important}
+@media(max-width:420px){#daycontent .eventtile summary{grid-template-columns:54px 1fr auto!important;padding:13px 12px!important;gap:8px!important}#daycontent .eventtile .eventdetails{margin-left:66px!important}#daycontent .eventtile time{font-size:12px!important}}
